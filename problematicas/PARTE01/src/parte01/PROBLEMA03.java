@@ -9,7 +9,7 @@ package parte01;
  * @author LEGION
  */
 public class PROBLEMA03 {
-    
+
     public static void main(String[] args) {
         int n = 1;
         int limite = 6;
@@ -25,4 +25,3 @@ public class PROBLEMA03 {
         System.out.printf("%s", reporte);
     }
 }
-

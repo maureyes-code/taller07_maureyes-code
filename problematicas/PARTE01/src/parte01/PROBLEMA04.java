@@ -9,13 +9,15 @@ package parte01;
  * @author ASUS
  */
 public class PROBLEMA04 {
-     public static void main(String[] args) {
+
+    public static void main(String[] args) {
         int n = 1;
         int limite = 8;
         int numerador = 1;
         int denominador = 1;
         String signo = "+";
         double suma = 0;
+        double termino;
         String reporte = "";
 
         while (n <= limite) {
@@ -29,7 +31,7 @@ public class PROBLEMA04 {
                 }
             }
 
-            double termino = (double) numerador / denominador;
+            termino = (double) numerador / denominador;
 
             if (n % 2 == 0) {
                 suma = suma - termino;
